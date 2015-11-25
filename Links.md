@@ -1,14 +1,11 @@
 The Part
-
 http://www.ebay.com/itm/231582325188
 
 Adafruit Info
-
 https://learn.adafruit.com/adafruit-10-dof-imu-breakout-lsm303-l3gd20-bmp180/connecting-it-up
 https://learn.adafruit.com/adafruit-10-dof-imu-breakout-lsm303-l3gd20-bmp180/software
 
 I2C Info
-
 http://playground.arduino.cc/Main/I2cScanner
 http://forum.arduino.cc/index.php?topic=197360
 https://www.arduino.cc/en/Reference/Wire
