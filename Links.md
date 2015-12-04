@@ -31,3 +31,6 @@ Power (2 cr2032 lithium in series):
 http://www.ebay.com/itm/301550422980 (batteries)
 http://www.ebay.com/itm/272046899544 (side by side)
 http://www.ebay.com/itm/141486428589 (stacked)
+
+Battery Monitor  
+http://provideyourown.com/2012/secret-arduino-voltmeter-measure-battery-voltage/  
