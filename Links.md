@@ -34,3 +34,4 @@ http://www.ebay.com/itm/141486428589 (stacked)
 
 Battery Monitor  
 http://provideyourown.com/2012/secret-arduino-voltmeter-measure-battery-voltage/  
+http://www.advanced-monolithic.com/pdf/ds1117.pdf (sd card voltage regulator)  
