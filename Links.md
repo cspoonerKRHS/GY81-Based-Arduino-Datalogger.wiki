@@ -38,4 +38,5 @@ http://www.advanced-monolithic.com/pdf/ds1117.pdf (sd card voltage regulator)
 
 Geda (PCB Layout Tool)  
 http://wiki.evilmadscientist.com/GEDA_Resources 
-http://hobby-electrons.sourceforge.net/tutorials/gEDA/index.html
+http://hobby-electrons.sourceforge.net/tutorials/gEDA/index.html  
+http://robobrrd.com/learn/pcb_enclosure/ (Geda to Inventor)  
