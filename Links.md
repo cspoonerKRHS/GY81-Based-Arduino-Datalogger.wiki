@@ -34,4 +34,8 @@ http://www.ebay.com/itm/141486428589 (stacked)
 
 Battery Monitor  
 http://provideyourown.com/2012/secret-arduino-voltmeter-measure-battery-voltage/  
-http://www.advanced-monolithic.com/pdf/ds1117.pdf (sd card voltage regulator)  
+http://www.advanced-monolithic.com/pdf/ds1117.pdf (sd card voltage regulator) 
+
+Geda (PCB Layout Tool)  
+http://wiki.evilmadscientist.com/GEDA_Resources 
+http://hobby-electrons.sourceforge.net/tutorials/gEDA/index.html
